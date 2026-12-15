@@ -1,0 +1,62 @@
+/* Design tokens: the only file allowed to hold raw colour, font and spacing values.
+   Source of truth: .claude/skills/brand-guidelines/SKILL.md */
+:root {
+  /* Colour */
+  --color-ink: #14213d;
+  --color-ink-soft: #24335a;
+  --color-paper: #fbf8f3;
+  --color-card: #fff;
+  --color-signal: #ff6b3d;
+  --color-signal-strong: #f2552a;
+  --color-signal-soft: #ffe6dc;
+  --color-moss: #2f7d63;
+  --color-moss-soft: #dcefe7;
+  --color-slate: #4d5566;
+  --color-line: #e7e1d6;
+  --color-error: #b42318;
+  --color-on-dark: #fbf8f3;
+  --color-on-dark-muted: #c3c9d6;
+  --color-sky-soft: #dde7fb;
+
+  /* Typography */
+  --font-display: 'Fraunces', georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
+  --step-5: clamp(2.5rem, 1.8rem + 3.5vw, 4.25rem);
+  --step-4: clamp(2rem, 1.6rem + 2vw, 3rem);
+  --step-3: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --step-2: 1.25rem;
+  --step-1: 1.125rem;
+  --step-0: 1rem;
+  --step-minus-1: 0.875rem;
+  --leading-tight: 1.1;
+  --leading-body: 1.6;
+  --measure: 65ch;
+
+  /* Spacing (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Shape and depth */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(20 33 61 / 6%), 0 8px 24px rgb(20 33 61 / 8%);
+  --border: 1px solid var(--color-line);
+
+  /* Layout */
+  --container: 72rem;
+  --container-narrow: 48rem;
+  --header-height: 4.5rem;
+  --tap-target: 2.75rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration: 200ms;
+}
